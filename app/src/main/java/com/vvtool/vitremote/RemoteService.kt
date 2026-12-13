@@ -661,7 +661,7 @@ class RemoteService : AccessibilityService(), WebServer.Listener {
                             } else {
                                 val x = bounds.centerX().toFloat()
                                 val y1 = bounds.centerY().toFloat()
-                                val y2 = (bounds.top - (bounds.height() * 0.8f)).coerceAtLeast(1).toFloat()
+                                val y2 = (bounds.top - (bounds.height() * 0.8f)).coerceAtLeast(1f)
                                 val swipePath = Path().apply { moveTo(x, y1); lineTo(x, y2) }
                                 val swipe = GestureDescription.Builder()
                                     .addStroke(GestureDescription.StrokeDescription(swipePath, 0, 360))
